@@ -1,4 +1,4 @@
-//package com.sd.kafka.streams.kafkaconnect;
+package org.example.streams.kafkaconnect;//package com.sd.kafka.streams.kafkaconnect;
 //
 //import org.springframework.kafka.support.serializer.JsonSerde;
 //

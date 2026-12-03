@@ -1,4 +1,4 @@
-package com.sd.kafka.streams.basic.logs;
+package org.example.streams.basic.logs;
 
 import org.apache.kafka.clients.producer.KafkaProducer;
 import org.apache.kafka.clients.producer.ProducerConfig;

@@ -1,7 +1,6 @@
-package com.sd.kafka.streams.statestore.aggregate;
+package org.example.streams.statestore.aggregate;
 
 import com.sd.kafka.avro.ElectronicOrder;
-import io.confluent.kafka.serializers.AbstractKafkaSchemaSerDeConfig;
 import io.confluent.kafka.serializers.KafkaAvroSerializer;
 import io.confluent.kafka.streams.serdes.avro.SpecificAvroSerde;
 import org.apache.avro.specific.SpecificRecord;

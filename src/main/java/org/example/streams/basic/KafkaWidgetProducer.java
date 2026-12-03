@@ -1,4 +1,4 @@
-package com.sd.kafka.streams.basic;
+package org.example.streams.basic;
 
 import org.apache.kafka.clients.producer.KafkaProducer;
 import org.apache.kafka.clients.producer.ProducerConfig;
@@ -15,7 +15,7 @@ public class KafkaWidgetProducer {
         Properties props = new Properties();
         props.put(ProducerConfig.BOOTSTRAP_SERVERS_CONFIG, "localhost:19092");
         props.put(ProducerConfig.KEY_SERIALIZER_CLASS_CONFIG, "org.apache.kafka.common.serialization.StringSerializer");
-        props.put(ProducerConfig.VALUE_SERIALIZER_CLASS_CONFIG, "com.sd.kafka.streams.basic.WidgetJsonSerializer");
+        props.put(ProducerConfig.VALUE_SERIALIZER_CLASS_CONFIG, "org.example.streams.basic.WidgetJsonSerializer");
 
         try (KafkaProducer<String, Widget> producer = new KafkaProducer<>(props)) {
             Widget widget =  randomWidget();

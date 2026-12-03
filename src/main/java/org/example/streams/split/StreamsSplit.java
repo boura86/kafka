@@ -1,4 +1,4 @@
-package com.sd.kafka.streams.split;
+package org.example.streams.split;
 
 import com.sd.kafka.avro.ActingEvent;
 import io.confluent.kafka.serializers.AbstractKafkaSchemaSerDeConfig;

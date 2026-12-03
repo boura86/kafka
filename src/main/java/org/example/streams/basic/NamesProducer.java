@@ -1,4 +1,4 @@
-package com.sd.kafka.streams.basic;
+package org.example.streams.basic;
 
 import org.apache.commons.lang3.RandomStringUtils;
 import org.apache.kafka.clients.producer.KafkaProducer;
@@ -6,8 +6,8 @@ import org.apache.kafka.clients.producer.ProducerConfig;
 import org.apache.kafka.clients.producer.ProducerRecord;
 import org.apache.kafka.common.serialization.StringSerializer;
 
-import java.util.Properties;
 import java.util.List;
+import java.util.Properties;
 
 public class NamesProducer {
 

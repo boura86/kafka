@@ -1,4 +1,4 @@
-package com.sd.kafka.streams.kafkaconnect;
+package org.example.streams.kafkaconnect;
 
 public record PGUser(
     Integer id,

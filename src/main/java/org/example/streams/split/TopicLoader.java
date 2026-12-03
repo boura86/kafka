@@ -1,4 +1,4 @@
-package com.sd.kafka.streams.split;
+package org.example.streams.split;
 
 import com.sd.kafka.avro.ActingEvent;
 import io.confluent.kafka.serializers.AbstractKafkaSchemaSerDeConfig;
@@ -18,7 +18,7 @@ import java.util.List;
 import java.util.Properties;
 import java.util.concurrent.ExecutionException;
 
-import static com.sd.kafka.streams.split.StreamsSplit.*;
+import static org.example.streams.split.StreamsSplit.*;
 
 public class TopicLoader {
 

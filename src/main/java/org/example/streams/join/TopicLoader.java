@@ -1,20 +1,16 @@
-package com.sd.kafka.streams.join;
+package org.example.streams.join;
 
 
 import com.sd.kafka.avro.ApplianceOrder;
 import com.sd.kafka.avro.ElectronicOrder;
-import com.sd.kafka.avro.User;
 import io.confluent.kafka.serializers.KafkaAvroSerializer;
 import org.apache.avro.specific.SpecificRecord;
 import org.apache.kafka.clients.admin.Admin;
 import org.apache.kafka.clients.admin.NewTopic;
-import org.apache.kafka.clients.producer.Callback;
-import org.apache.kafka.clients.producer.KafkaProducer;
-import org.apache.kafka.clients.producer.Producer;
-import org.apache.kafka.clients.producer.ProducerConfig;
-import org.apache.kafka.clients.producer.ProducerRecord;
+import org.apache.kafka.clients.producer.*;
 import org.apache.kafka.common.serialization.StringSerializer;
 import org.apache.kafka.streams.StreamsConfig;
+import org.example.avro.User;
 
 import java.io.IOException;
 import java.time.Instant;

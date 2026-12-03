@@ -1,4 +1,4 @@
-package com.sd.kafka.streams.basic;
+package org.example.streams.basic;
 public enum Colour {
     RED("1", "Red Colour"),
     GREEN("2", "Green Colour"),

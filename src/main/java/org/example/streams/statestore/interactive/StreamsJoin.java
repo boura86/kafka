@@ -1,10 +1,9 @@
-package com.sd.kafka.streams.statestore.interactive;
+package org.example.streams.statestore.interactive;
 
 
 import com.sd.kafka.avro.ApplianceOrder;
 import com.sd.kafka.avro.CombinedOrder;
 import com.sd.kafka.avro.ElectronicOrder;
-import com.sd.kafka.avro.User;
 import io.confluent.kafka.serializers.KafkaAvroSerializer;
 import io.confluent.kafka.streams.serdes.avro.SpecificAvroSerde;
 import org.apache.avro.specific.SpecificRecord;
@@ -20,6 +19,7 @@ import org.apache.kafka.streams.kstream.*;
 import org.apache.kafka.streams.state.KeyValueStore;
 import org.apache.kafka.streams.state.QueryableStoreTypes;
 import org.apache.kafka.streams.state.ReadOnlyKeyValueStore;
+import org.example.avro.User;
 
 import java.io.IOException;
 import java.time.Duration;

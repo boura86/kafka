@@ -1,9 +1,9 @@
-package com.sd.kafka.streams.statestore.interactive;
+package org.example.streams.statestore.interactive;
 
 
 import com.sd.kafka.avro.ApplianceOrder;
 import com.sd.kafka.avro.ElectronicOrder;
-import com.sd.kafka.avro.User;
+
 import io.confluent.kafka.serializers.KafkaAvroSerializer;
 import org.apache.avro.specific.SpecificRecord;
 import org.apache.kafka.clients.admin.Admin;
@@ -11,6 +11,7 @@ import org.apache.kafka.clients.admin.NewTopic;
 import org.apache.kafka.clients.producer.*;
 import org.apache.kafka.common.serialization.StringSerializer;
 import org.apache.kafka.streams.StreamsConfig;
+import org.example.avro.User;
 
 import java.io.IOException;
 import java.time.Instant;

@@ -1,10 +1,10 @@
-package com.sd.kafka.streams.join;
+package org.example.streams.join;
 
 
 import com.sd.kafka.avro.ApplianceOrder;
 import com.sd.kafka.avro.CombinedOrder;
 import com.sd.kafka.avro.ElectronicOrder;
-import com.sd.kafka.avro.User;
+
 import io.confluent.kafka.serializers.AbstractKafkaSchemaSerDeConfig;
 import io.confluent.kafka.serializers.KafkaAvroDeserializer;
 import io.confluent.kafka.streams.serdes.avro.SpecificAvroSerde;
@@ -16,15 +16,8 @@ import org.apache.kafka.common.serialization.StringSerializer;
 import org.apache.kafka.streams.KafkaStreams;
 import org.apache.kafka.streams.StreamsBuilder;
 import org.apache.kafka.streams.StreamsConfig;
-import org.apache.kafka.streams.kstream.Consumed;
-import org.apache.kafka.streams.kstream.JoinWindows;
-import org.apache.kafka.streams.kstream.Joined;
-import org.apache.kafka.streams.kstream.KStream;
-import org.apache.kafka.streams.kstream.KTable;
-import org.apache.kafka.streams.kstream.Materialized;
-import org.apache.kafka.streams.kstream.Produced;
-import org.apache.kafka.streams.kstream.StreamJoined;
-import org.apache.kafka.streams.kstream.ValueJoiner;
+import org.apache.kafka.streams.kstream.*;
+import org.example.avro.User;
 
 import java.io.IOException;
 import java.time.Duration;

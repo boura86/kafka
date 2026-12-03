@@ -1,4 +1,4 @@
-package com.sd.kafka.streams.basic.logs;
+package org.example.streams.basic.logs;
 
 import org.apache.kafka.common.serialization.Serdes;
 import org.apache.kafka.streams.KafkaStreams;
@@ -31,9 +31,9 @@ public class LogsWithStreams {
                .peek((key, line) -> System.out.println("Consumed: " + line))
                .split()
                .branch((key, line) -> line != null && line.startsWith("ERROR"),
-                       Branched.withConsumer(s -> s.to("error-logs")))
+                       Branched.withConsumer(s -> s.to("error--stream-logs")))
                .defaultBranch(
-                       Branched.withConsumer(s -> s.to("other-logs")));
+                       Branched.withConsumer(s -> s.to("other--stream-logs")));
 
         // Step 2 of the demo: replace the last lines with a transformation, e.g.
         //   .mapValues(line -> line.toUpperCase())   before .split()
